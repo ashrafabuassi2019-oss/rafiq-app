@@ -1,0 +1,10 @@
+{
+  "name": "رفيق القرآن والقراءة",
+  "short_name": "رفيق",
+  "start_url": "./",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#f5f7fb",
+  "theme_color": "#0f2a5f"
+}
